@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **LED and Resistor board**
+
 # LED and Resistor board
 KiCad LED and resistor practice board.
 
@@ -12,3 +14,7 @@ KiCad LED and resistor practice board.
 KiCad 5 format (`.pro` / `.sch`); KiCad 6+ converts it on open.
 
 _Draft by the indexer (2026-10-29), from folder and file names only. Correct anything that is wrong._
+
+---
+
+[↑ Up to projects](../README.md)

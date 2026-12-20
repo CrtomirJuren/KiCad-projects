@@ -1,4 +1,29 @@
+[C:\KiCad](../README.md) / **projects**
+
 # KiCad Projects
+
+## Projects index
+
+One line per project, from the first paragraph of its README. Generated from the atlas map; to refresh run
+`scan.py readme-index` in C:\atlas and replace this table with the one in `drafts\readme-index\KiCad-projects-README.md`.
+
+| Project | What it is | Status · last activity |
+|---|---|---|
+| [5V regulator](5V%20regulator/README.md) | KiCad 5 V regulator board (learning project). | Dormant · 2026-10-29 |
+| [BreadboardPowerSupply](BreadboardPowerSupply/README.md) | Double-sided PCB for a 5V power supply. You will be able to use this power supply to power your breadboard Arduino projects, or any project that requires a 5V power supply. As an input to your power s... | Dormant · 2026-10-19 |
+| [kicad-bom-scripts-master](kicad-bom-scripts-master/README.md) | Leftover of the third-party KiCad BOM scripts collection. | Dormant · 2026-10-29 |
+| [kicad-oil-level-sensor](kicad-oil-level-sensor/README.md) | KiCad PCBs for the oil level sensor test: sensor board and relay board. | Dormant · 2026-10-29 |
+| [LCD-Rpi3-HAT](LCD-Rpi3-HAT/README.md) | -	Raspberry 3 HAT -	IO pin expander MCP23017-E_sp -	5 buttons: L,R,U,D, Enter -	3 led indicator -	LCD 4bit data | Archived · 2020-01-02 |
+| [learning](learning/README.md) | KiCad learning exercises (making a new footprint). | Dormant · 2026-10-29 |
+| [LED and Resistor board](LED%20and%20Resistor%20board/README.md) | KiCad LED and resistor practice board. | Dormant · 2026-10-29 |
+| [mcp_connection_test](mcp_connection_test/README.md) | KiCad test project used to check the KiCad MCP server connection. | Dormant · 2026-10-29 |
+| [Multi-Function-Shield](Multi-Function-Shield/README.md) | -	Raspberry 3 HAT -	IO pin expander MCP23017-E_sp -	5 buttons: L,R,U,D, Enter -	3 led indicator -	LCD 4bit data | Archived · 2020-01-02 |
+| [MyFirstKiCadProject](MyFirstKiCadProject/README.md) | First KiCad project (tutorial). | Dormant · 2026-10-29 |
+| [Plugins](Plugins/README.md) | Third-party KiCad plugins (InteractiveHtmlBom). | Dormant · 2026-10-29 |
+| [RaspberryPIFullStackHAT](RaspberryPIFullStackHAT/README.md) | KiCad Raspberry Pi HAT with DHT22 sensor (full-stack demo). | Dormant · 2026-10-29 |
+| [RaspPi3TemplateHAT](RaspPi3TemplateHAT/README.md) | KiCad Raspberry Pi 3 HAT template (board outline, GPIO header). | Dormant · 2026-10-29 |
+| [slike](slike/README.md) | Images for KiCad learning notes (design process, Gerber/drill export, logos). | Dormant · 2026-10-29 |
+
 
 <img src="slike/kicad logo.png" style="zoom:50%;" />
 
@@ -109,3 +134,6 @@ Tested with visual studio 2017.
 -	KiCad Project Link
 -	Folder Link
 
+---
+
+[↑ Up to C:\KiCad](../README.md)

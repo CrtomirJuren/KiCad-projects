@@ -1,0 +1,8 @@
+
+# Junk (added by the atlas, 2026-12-19)
+*.bak
+fp-info-cache
+__pycache__/
+*.pyc
+*-backups/
+*.backup

@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **5V regulator**
+
 # 5V regulator
 KiCad 5 V regulator board (learning project).
 
@@ -17,3 +19,7 @@ KiCad 5 V regulator board (learning project).
 KiCad 5 format (`.pro` / `.sch`); KiCad 6+ converts it on open.
 
 _Draft by the indexer (2026-10-29), from folder and file names only. Correct anything that is wrong._
+
+---
+
+[↑ Up to projects](../README.md)

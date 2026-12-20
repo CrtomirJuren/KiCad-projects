@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **RaspPi3TemplateHAT**
+
 # RaspPi3TemplateHAT
 KiCad Raspberry Pi 3 HAT template (board outline, GPIO header).
 
@@ -13,3 +15,7 @@ KiCad Raspberry Pi 3 HAT template (board outline, GPIO header).
 KiCad 5 format (`.pro` / `.sch`); KiCad 6+ converts it on open. Copy the folder to start a new HAT.
 
 _Draft by the indexer (2026-10-29), from folder and file names only. Correct anything that is wrong._
+
+---
+
+[↑ Up to projects](../README.md)

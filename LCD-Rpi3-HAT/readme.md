@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **LCD-Rpi3-HAT**
+
 #	LCD-Rpi3-HAT
 
 ##	Project info
@@ -41,3 +43,7 @@
 
 ##	3D View
 ![](pictures/LCD-Rpi3-HAT 3D.png)
+
+---
+
+[↑ Up to projects](../README.md)

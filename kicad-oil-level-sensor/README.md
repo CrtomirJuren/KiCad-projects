@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **kicad-oil-level-sensor**
+
 # kicad-oil-level-sensor
 KiCad PCBs for the oil level sensor test: sensor board and relay board.
 
@@ -18,3 +20,7 @@ KiCad PCBs for the oil level sensor test: sensor board and relay board.
 Open `kicad-oil-level-sensor.kicad_pro` in KiCad 8+. Test software: `C:\labview\projects\HIA_LAB_OilLevelSensor`.
 
 _Draft by the indexer (2026-10-29), from folder and file names only. Correct anything that is wrong._
+
+---
+
+[↑ Up to projects](../README.md)

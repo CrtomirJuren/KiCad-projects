@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **BreadboardPowerSupply**
+
 #	Breadboard Power Supply - KiCadLikeAPro
 
 | Date       | Version | Comment                         |
@@ -36,3 +38,6 @@ PCB dimensions: 52,070mm* 30,48mm
 
 ## Bill of Materials - BOM
 
+---
+
+[↑ Up to projects](../README.md)

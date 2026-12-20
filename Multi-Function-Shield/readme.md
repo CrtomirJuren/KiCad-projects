@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **Multi-Function-Shield**
+
 #	Multi-Function-Shield
 
 ##	Project info
@@ -42,3 +44,7 @@
 
 ##	3D View
 ![](pictures/LCD-Rpi3-HAT 3D.png)
+
+---
+
+[↑ Up to projects](../README.md)

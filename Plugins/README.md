@@ -1,3 +1,5 @@
+[C:\KiCad](../../README.md) / [projects](../README.md) / **Plugins**
+
 # Plugins
 Third-party KiCad plugins (InteractiveHtmlBom).
 
@@ -12,3 +14,7 @@ Third-party KiCad plugins (InteractiveHtmlBom).
 Copy a plugin folder into KiCad's `scripting/plugins` folder to use it.
 
 _Draft by the indexer (2026-10-29), from folder and file names only. Correct anything that is wrong._
+
+---
+
+[↑ Up to projects](../README.md)
