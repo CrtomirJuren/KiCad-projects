@@ -6,3 +6,4 @@ __pycache__/
 *.pyc
 *-backups/
 *.backup
+mcp_connection_test/mcp_connection_test/.history/
